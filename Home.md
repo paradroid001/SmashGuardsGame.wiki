@@ -1,7 +1,7 @@
 Welcome to the SmashGuardsGame wiki!
 
 * [Story](https://github.com/paradroid001/SmashGuardsGame/wiki/Story)
-* [Aesthetics | Aesthetics]
+* [Aesthetics] https://github.com/paradroid001/SmashGuardsGame/wiki/Aesthetics
 * Game Design
 * Naming Standards
 * Coding Standards

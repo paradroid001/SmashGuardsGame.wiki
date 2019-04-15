@@ -4,5 +4,7 @@ Welcome to the SmashGuardsGame wiki!
 * Aesthetics
 * Game Design
 * Naming Standards
+* Coding Standards
+* Photoshop Export Settings
 
 

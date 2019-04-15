@@ -1,6 +1,6 @@
 Welcome to the SmashGuardsGame wiki!
 
-* Story
+* [Story](https://github.com/paradroid001/SmashGuardsGame/wiki/Story)
 * Aesthetics
 * Game Design
 * Naming Standards

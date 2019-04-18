@@ -7,5 +7,6 @@ Welcome to the SmashGuardsGame wiki!
 * Coding Standards
 * Photoshop Export Settings
 * [Unity Checklist](https://github.com/paradroid001/SmashGuardsGame/wiki/Unity-Checklist)
+Colour Palette Styles Reference
 
 

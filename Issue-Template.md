@@ -1,4 +1,4 @@
-`**Describe the bug**
+> **Describe the bug**
 
 A clear and concise description of what the bug is.
 
@@ -23,4 +23,4 @@ If applicable, add screenshots to help explain your problem.
 - OS: [e.g. Windows10, Windows8.1, MacOSX]
 
 **Additional context**
-Add any other context about the problem here.`
+Add any other context about the problem here.

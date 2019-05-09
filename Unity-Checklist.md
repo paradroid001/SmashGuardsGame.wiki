@@ -14,6 +14,7 @@ Note that the Unity best practices for lighting mention emissives:
 > have any control of them once the scene is running.
 
 See the [[Aesthetics|Aesthetics]] page for more details.
+See the [[Story page|Story]]
 ***
 
 ## Textures ##
